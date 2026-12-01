@@ -47,6 +47,10 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 claude mcp add ai-brand-visibility "https://mcp.apify.com?tools=pomlabs/ai-brand-visibility" -t http
 ```
 
+## Support, feedback and requests
+
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
+
 ## More Actors by Pom Labs
 
 - [YouTube Transcript Scraper: Translate, No Login · $3/1K](https://apify.com/pomlabs/youtube-transcript-scraper?utm_source=github&utm_medium=readme&utm_campaign=ai-brand-visibility)
